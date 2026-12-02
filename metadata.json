@@ -1,0 +1,8 @@
+{
+  "name": "NEXUS 7: Mật Mã Toán Học",
+  "description": "Web game ôn tập Toán lớp 7 cả năm (Học kỳ 1 và Học kỳ 2) dành cho học sinh khá với 5 dạng thử thách tương tác, gợi ý theo nấc, lời giải chi tiết và hệ thống Lõi Dữ Liệu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
